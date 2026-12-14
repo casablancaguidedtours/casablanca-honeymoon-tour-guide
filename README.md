@@ -24,3 +24,18 @@ Every honeymoon route is different — hotel location, mosque entry timing, how 
 ## Book a private Casablanca honeymoon tour
 
 Plan your Casablanca honeymoon tour for couples at [casablancaguidedtours.com](https://www.casablancaguidedtours.com/) or message us on WhatsApp **+212701664704** with your date, hotel and the pace you have in mind. We will reply with a written quote for a private day at Hassan II Mosque, in the Habous and along the Corniche at sunset.
+
+
+## More Casablanca guides
+
+**Book this tour:** [Casablanca honeymoon tours for couples with Casablanca Guided Tours](https://www.casablancaguidedtours.com/tours)
+
+More guides from Casablanca Guided Tours:
+
+- [Casablanca layover tour guide](https://casablancaguidedtours.github.io/casablanca-layover-tour-guide/)
+- [Casablanca shore excursion guide](https://casablancaguidedtours.github.io/casablanca-shore-excursion-guide/)
+- [Casablanca shore excursion planner](https://casablancaguidedtours.github.io/casablanca-shore-excursion-planner/)
+- [Casablanca airport transfer guide](https://casablancaguidedtours.github.io/casablanca-airport-transfer-guide/)
+- [Hassan II Mosque guide](https://casablancaguidedtours.github.io/casablanca-hassan-ii-mosque-guide/)
+- [Casablanca private driver guide](https://casablancaguidedtours.github.io/casablanca-private-driver-guide/)
+- [Casablanca family tour guide](https://casablancaguidedtours.github.io/casablanca-family-tour-guide/)
